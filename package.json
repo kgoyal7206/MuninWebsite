@@ -1,0 +1,9 @@
+{
+  "name": "munin-dynamics-website",
+  "version": "1.0.0",
+  "description": "Munin Dynamics company website",
+  "scripts": {
+    "start": "npx live-server --port=3000 --open=/",
+    "preview": "npx live-server --port=3000 --open=/"
+  }
+}
